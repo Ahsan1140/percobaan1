@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
-
+//hai
 int main(){
     string member;
     do{
