@@ -15,3 +15,5 @@ int main(){
     }}while(member != "y" && member != "Y" && member != "n" && member != "N");
     return 0;
 }
+
+cout << "gila kamu!!!";
